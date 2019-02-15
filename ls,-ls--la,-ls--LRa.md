@@ -1,0 +1,1 @@
+Läser in vad som finns i cd . mappen.
