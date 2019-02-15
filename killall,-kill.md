@@ -1,0 +1,1 @@
+kill är specifikt för att mörda en PID medan killall används för att avsluta namnprocesser.
