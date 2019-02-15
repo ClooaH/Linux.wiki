@@ -1,0 +1,1 @@
+move ett object till en annan dir.
